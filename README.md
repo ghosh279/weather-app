@@ -2,6 +2,8 @@
 
 A desktop weather app built with Python and PyQt5. Enter a city name to see its current weather from the OpenWeather API.
 
+<img src="screenshot.png" alt="Weather App showing 21°C / 71°F and a clear sky for Los Angeles" width="420" />
+
 ## Features
 
 - Search for any city
